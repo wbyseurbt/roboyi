@@ -1,0 +1,98 @@
+{
+  "robot_name": "urdf2",
+  "self_collisions_enabled": true,
+  "disabled_pairs": [
+    {
+      "link1": "base_link",
+      "link2": "Left_hip_pitch_link",
+      "reason": "Nested mechanism parts in the urdf2 assembly"
+    },
+    {
+      "link1": "Left_hip_pitch_link",
+      "link2": "Left_hip_roll_link",
+      "reason": "Nested mechanism parts in the urdf2 assembly"
+    },
+    {
+      "link1": "base_link",
+      "link2": "Left_hip_roll_link",
+      "reason": "Nested mechanism parts in the urdf2 assembly"
+    },
+    {
+      "link1": "Left_hip_roll_link",
+      "link2": "Left_thigh_link",
+      "reason": "Nested mechanism parts in the urdf2 assembly"
+    },
+    {
+      "link1": "Left_hip_pitch_link",
+      "link2": "Left_thigh_link",
+      "reason": "Nested mechanism parts in the urdf2 assembly"
+    },
+    {
+      "link1": "Left_thigh_link",
+      "link2": "Left_shank_link",
+      "reason": "Nested mechanism parts in the urdf2 assembly"
+    },
+    {
+      "link1": "Left_hip_roll_link",
+      "link2": "Left_shank_link",
+      "reason": "Nested mechanism parts in the urdf2 assembly"
+    },
+    {
+      "link1": "Left_shank_link",
+      "link2": "Left_foot_link",
+      "reason": "Nested mechanism parts in the urdf2 assembly"
+    },
+    {
+      "link1": "Left_thigh_link",
+      "link2": "Left_foot_link",
+      "reason": "Nested mechanism parts in the urdf2 assembly"
+    },
+    {
+      "link1": "base_link",
+      "link2": "Right_hip_pitch_link",
+      "reason": "Nested mechanism parts in the urdf2 assembly"
+    },
+    {
+      "link1": "Right_hip_pitch_link",
+      "link2": "Right_hip_roll_link",
+      "reason": "Nested mechanism parts in the urdf2 assembly"
+    },
+    {
+      "link1": "base_link",
+      "link2": "Right_hip_roll_link",
+      "reason": "Nested mechanism parts in the urdf2 assembly"
+    },
+    {
+      "link1": "Right_hip_roll_link",
+      "link2": "Right_thigh_link",
+      "reason": "Nested mechanism parts in the urdf2 assembly"
+    },
+    {
+      "link1": "Right_hip_pitch_link",
+      "link2": "Right_thigh_link",
+      "reason": "Nested mechanism parts in the urdf2 assembly"
+    },
+    {
+      "link1": "Right_thigh_link",
+      "link2": "Right_shank_link",
+      "reason": "Nested mechanism parts in the urdf2 assembly"
+    },
+    {
+      "link1": "Right_hip_roll_link",
+      "link2": "Right_shank_link",
+      "reason": "Nested mechanism parts in the urdf2 assembly"
+    },
+    {
+      "link1": "Right_shank_link",
+      "link2": "Right_foot_link",
+      "reason": "Nested mechanism parts in the urdf2 assembly"
+    },
+    {
+      "link1": "Right_thigh_link",
+      "link2": "Right_foot_link",
+      "reason": "Nested mechanism parts in the urdf2 assembly"
+    }
+  ],
+  "standard_urdf_limitation": "Apply urdf2.srdf or this manifest explicitly when importing standard URDF.",
+  "usd_link_path_template": "/urdf2/Geometry/{link_name}"
+}

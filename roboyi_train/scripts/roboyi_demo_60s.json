@@ -1,0 +1,8 @@
+[
+  {"end_s": 10, "vx": 0.2, "vy": 0.0, "wz": 0.0, "label": "Forward 0.20 m/s"},
+  {"end_s": 20, "vx": 0.3, "vy": 0.0, "wz": 0.0, "label": "Forward 0.30 m/s"},
+  {"end_s": 30, "vx": 0.3, "vy": 0.0, "wz": 0.12, "label": "Left turn"},
+  {"end_s": 40, "vx": 0.4, "vy": 0.0, "wz": 0.0, "label": "Forward 0.40 m/s"},
+  {"end_s": 50, "vx": 0.3, "vy": 0.0, "wz": -0.12, "label": "Right turn"},
+  {"end_s": 60, "vx": 0.2, "vy": 0.0, "wz": 0.0, "label": "Forward 0.20 m/s"}
+]

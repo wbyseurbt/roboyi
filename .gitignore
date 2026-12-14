@@ -1,11 +1,35 @@
-*.egg-info
-*.pyc
-.vscode
-outputs
-logs
-run_bash.sh
-wandb
-*.png
-*.mp4
+# Python environments, caches and build artifacts
 .venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
 .ipynb_checkpoints/
+.mypy_cache/
+build/
+dist/
+
+# Local tools and settings
+.vscode/
+.idea/
+.DS_Store
+.mcp.json
+.env
+.env.local
+
+# Training runs and recordings
+/roboyi_train/logs/
+/roboyi_train/outputs/
+/roboyi_train/**/wandb/
+/roboyi_train/**/run_bash.sh
+
+# Local recordings anywhere in the repository
+video/
+videos/
+*.[mM][pP]4
+*.[mM][oO][vV]
+*.[mM][kK][vV]
+*.[aA][vV][iI]
+*.[wW][eE][bB][mM]
+*.[mM]4[vV]

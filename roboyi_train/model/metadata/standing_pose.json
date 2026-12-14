@@ -1,0 +1,39 @@
+{
+  "robot_name": "urdf2",
+  "zero_definition": "Upright base, CAD knee zeros, and both fitted sole normals vertical. Software offsets are solved using hip roll and ankle only.",
+  "source": "urdf/urdf2.urdf and both CAD sole meshes",
+  "old_urdf_q_equals_new_q_plus_rad": {
+    "Left_pitch": 0.0,
+    "Left_roll": -0.020543095607927834,
+    "Left_yaw": 0.0,
+    "Left_knee": 0.0,
+    "Left_ankle": 0,
+    "Right_pitch": 0.0,
+    "Right_roll": 0.020543102282961433,
+    "Right_yaw": 0.0,
+    "Right_knee": 0.0,
+    "Right_ankle": 0
+  },
+  "new_zero_joint_positions_rad": {
+    "Left_pitch": 0.0,
+    "Left_roll": 0.0,
+    "Left_yaw": 0.0,
+    "Left_knee": 0.0,
+    "Left_ankle": 0.0,
+    "Right_pitch": 0.0,
+    "Right_roll": 0.0,
+    "Right_yaw": 0.0,
+    "Right_knee": 0.0,
+    "Right_ankle": 0.0
+  },
+  "base_height_sole_at_ground_m": 0.4160500005338616,
+  "default_spawn_height_m": 0.4165500005338616,
+  "sole_mesh_min_height_at_spawn_m": {
+    "Left": 0.0005000000000000004,
+    "Right": 0.0005000001613115201
+  },
+  "root_axes": "+X forward, +Y left, +Z up (right-handed)",
+  "usd_floating_base": true,
+  "usd_rigid_body_layout": "siblings under /urdf2/Geometry",
+  "coordinate_convention_file": "coordinate_convention.json"
+}

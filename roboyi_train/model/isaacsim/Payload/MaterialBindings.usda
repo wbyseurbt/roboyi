@@ -1,0 +1,139 @@
+#usda 1.0
+(
+    defaultPrim = "urdf2"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "urdf2"
+{
+    def "Materials"
+    {
+        def Material "LightGray" (
+            prepend references = @./Materials.usda@</Materials/material_1>
+        )
+        {
+        }
+
+        def Material "DarkGray" (
+            prepend references = @./Materials.usda@</Materials/material_5>
+        )
+        {
+        }
+    }
+
+    over "Geometry"
+    {
+        over "base_link"
+        {
+            over "visual" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </urdf2/Materials/LightGray>
+            }
+        }
+
+        over "Left_hip_pitch_link"
+        {
+            over "visual" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </urdf2/Materials/LightGray>
+            }
+        }
+
+        over "Left_hip_roll_link"
+        {
+            over "visual" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </urdf2/Materials/LightGray>
+            }
+        }
+
+        over "Left_thigh_link"
+        {
+            over "visual" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </urdf2/Materials/LightGray>
+            }
+        }
+
+        over "Left_shank_link"
+        {
+            over "visual" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </urdf2/Materials/DarkGray>
+            }
+        }
+
+        over "Left_foot_link"
+        {
+            over "visual" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </urdf2/Materials/LightGray>
+            }
+        }
+
+        over "Right_hip_pitch_link"
+        {
+            over "visual" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </urdf2/Materials/DarkGray>
+            }
+        }
+
+        over "Right_hip_roll_link"
+        {
+            over "visual" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </urdf2/Materials/LightGray>
+            }
+        }
+
+        over "Right_thigh_link"
+        {
+            over "visual" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </urdf2/Materials/LightGray>
+            }
+        }
+
+        over "Right_shank_link"
+        {
+            over "visual" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </urdf2/Materials/LightGray>
+            }
+        }
+
+        over "Right_foot_link"
+        {
+            over "visual" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </urdf2/Materials/LightGray>
+            }
+        }
+    }
+}
+

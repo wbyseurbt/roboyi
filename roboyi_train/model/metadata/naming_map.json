@@ -1,0 +1,36 @@
+{
+  "robot_name": "urdf2",
+  "source": "urdf/urdf2.urdf",
+  "joint_renames": {
+    "left_pitch": "Left_pitch",
+    "Left_roll": "Left_roll",
+    "Left_yaw": "Left_yaw",
+    "Left_knee": "Left_knee",
+    "Left_sole": "Left_ankle",
+    "Right_pitch": "Right_pitch",
+    "Right_roll": "Right_roll",
+    "Right_yaw": "Right_yaw",
+    "Right_knee": "Right_knee",
+    "Right_sole": "Right_ankle"
+  },
+  "link_renames": {
+    "base_link": "base_link",
+    "Left_Link": "Left_hip_pitch_link",
+    "Left_roll": "Left_hip_roll_link",
+    "Left_yaw": "Left_thigh_link",
+    "Left_knee": "Left_shank_link",
+    "Left_sole": "Left_foot_link",
+    "Right_Link": "Right_hip_pitch_link",
+    "Right_roll": "Right_hip_roll_link",
+    "Right_yaw": "Right_thigh_link",
+    "Right_knee": "Right_shank_link",
+    "Right_sole": "Right_foot_link"
+  },
+  "entries": {
+    "urdf": "mujoco/meshes/urdf2.urdf",
+    "mujoco": "mujoco/urdf2.xml",
+    "mujoco_standing_scene": "mujoco/standing_scene.xml",
+    "usd": "isaacsim/urdf2.usda",
+    "usd_standing_scene": "isaacsim/standing_scene.usda"
+  }
+}

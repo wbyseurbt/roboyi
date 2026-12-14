@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="urdf2">
+  <disable_collisions link1="base_link" link2="Left_hip_pitch_link" reason="Assembly" />
+  <disable_collisions link1="Left_hip_pitch_link" link2="Left_hip_roll_link" reason="Assembly" />
+  <disable_collisions link1="base_link" link2="Left_hip_roll_link" reason="Assembly" />
+  <disable_collisions link1="Left_hip_roll_link" link2="Left_thigh_link" reason="Assembly" />
+  <disable_collisions link1="Left_hip_pitch_link" link2="Left_thigh_link" reason="Assembly" />
+  <disable_collisions link1="Left_thigh_link" link2="Left_shank_link" reason="Assembly" />
+  <disable_collisions link1="Left_hip_roll_link" link2="Left_shank_link" reason="Assembly" />
+  <disable_collisions link1="Left_shank_link" link2="Left_foot_link" reason="Assembly" />
+  <disable_collisions link1="Left_thigh_link" link2="Left_foot_link" reason="Assembly" />
+  <disable_collisions link1="base_link" link2="Right_hip_pitch_link" reason="Assembly" />
+  <disable_collisions link1="Right_hip_pitch_link" link2="Right_hip_roll_link" reason="Assembly" />
+  <disable_collisions link1="base_link" link2="Right_hip_roll_link" reason="Assembly" />
+  <disable_collisions link1="Right_hip_roll_link" link2="Right_thigh_link" reason="Assembly" />
+  <disable_collisions link1="Right_hip_pitch_link" link2="Right_thigh_link" reason="Assembly" />
+  <disable_collisions link1="Right_thigh_link" link2="Right_shank_link" reason="Assembly" />
+  <disable_collisions link1="Right_hip_roll_link" link2="Right_shank_link" reason="Assembly" />
+  <disable_collisions link1="Right_shank_link" link2="Right_foot_link" reason="Assembly" />
+  <disable_collisions link1="Right_thigh_link" link2="Right_foot_link" reason="Assembly" />
+</robot>

@@ -1,0 +1,71 @@
+{
+  "35_01": {
+    "frames": 343,
+    "duration_s": 6.84,
+    "source_frames_1based": [
+      13,
+      298
+    ],
+    "source_duration_s": 2.375,
+    "time_stretch": 2.88,
+    "travel_m": [
+      1.0189603755089924,
+      0.0041118186041853985
+    ],
+    "peak_joint_speed_rad_s": 2.8601605657108897,
+    "min_sole_z_m": 0.0,
+    "peak_clearance_m": [
+      0.03348536043425304,
+      0.026827000317492435
+    ],
+    "contact_slip_p95_m_s": 0.0028413364107918587,
+    "contact_slip_max_m_s": 0.006894694113797758,
+    "max_stance_gap_m": 8.894675897469506e-05
+  },
+  "35_02": {
+    "frames": 343,
+    "duration_s": 6.84,
+    "source_frames_1based": [
+      59,
+      346
+    ],
+    "source_duration_s": 2.3916666666666666,
+    "time_stretch": 2.8599303135888503,
+    "travel_m": [
+      1.0012624644753467,
+      0.013937730823373885
+    ],
+    "peak_joint_speed_rad_s": 2.8385215597065416,
+    "min_sole_z_m": 0.0,
+    "peak_clearance_m": [
+      0.031572969176293604,
+      0.027272925580602465
+    ],
+    "contact_slip_p95_m_s": 0.0031553609073249104,
+    "contact_slip_max_m_s": 0.022927239389567748,
+    "max_stance_gap_m": 0.00017102387929644053
+  },
+  "35_03": {
+    "frames": 456,
+    "duration_s": 9.1,
+    "source_frames_1based": [
+      57,
+      407
+    ],
+    "source_duration_s": 2.9166666666666665,
+    "time_stretch": 3.12,
+    "travel_m": [
+      1.219262653200194,
+      0.014532586147803492
+    ],
+    "peak_joint_speed_rad_s": 2.879271104533526,
+    "min_sole_z_m": 0.0,
+    "peak_clearance_m": [
+      0.041770768422356025,
+      0.03104994135353712
+    ],
+    "contact_slip_p95_m_s": 0.0027645862063135165,
+    "contact_slip_max_m_s": 0.010432190814347734,
+    "max_stance_gap_m": 0.00012871264615386957
+  }
+}

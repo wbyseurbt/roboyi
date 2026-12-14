@@ -1,0 +1,74 @@
+{
+  "robot_name": "urdf2",
+  "status": "urdf2 simulation settings. CAD documents DM4340-series motors but has no joint limit or speed calibration.",
+  "motor_family": "DM4340 (CAD export labels)",
+  "sources": {
+    "simulation_parameters_and_position_limits": "mjcf/urdf2.xml",
+    "motor_family": "urdf/urdf2.csv",
+    "placeholder_velocity_limit": "model example simulation default"
+  },
+  "joint_effort_limit_Nm": 28.0,
+  "joint_velocity_limit_rad_s": 3.0,
+  "kp_Nm_per_rad": 100.0,
+  "kv_Nm_s_per_rad": 1.0,
+  "passive_damping_Nm_s_per_rad": 0.05,
+  "joint_reflected_armature_kg_m2": 0.01,
+  "joint_dry_friction_Nm": 0.01,
+  "joint_position_limits_rad": {
+    "Left_pitch": [
+      -1.2,
+      1.2
+    ],
+    "Left_roll": [
+      -0.47945690439207217,
+      0.5205430956079279
+    ],
+    "Left_yaw": [
+      -0.9,
+      0.9
+    ],
+    "Left_knee": [
+      -1.5,
+      1.5
+    ],
+    "Left_ankle": [
+      -0.9,
+      0.9
+    ],
+    "Right_pitch": [
+      -1.2,
+      1.2
+    ],
+    "Right_roll": [
+      -0.5205431022829614,
+      0.4794568977170386
+    ],
+    "Right_yaw": [
+      -0.9,
+      0.9
+    ],
+    "Right_knee": [
+      -1.5,
+      1.5
+    ],
+    "Right_ankle": [
+      -0.9,
+      0.9
+    ]
+  },
+  "parameter_notes": {
+    "limits": "urdf2 original MJCF simulation bounds shifted by the software zero offsets. 3 rad/s is the example simulation default. Neither is a measured hardware limit.",
+    "urdf": "Standard URDF declares velocity, effort, position bounds and passive dynamics. Configure armature and position controller in the importer.",
+    "usd_physx": "Angular gains, viscous damping, velocity and position limits use USD degree-based attributes. Joint dry friction uses equal static and dynamic effort.",
+    "mujoco_xml": "Position actuator has force and command ranges. Joint speed is not enforced by the native position actuator."
+  },
+  "reference_training_kv_Nm_s_per_rad": 1.0,
+  "controller_override": {
+    "date": "2026-11-30",
+    "source": "User requested kp=100, kd=1 for training and sim2sim",
+    "delivery_gains_before_override": {
+      "kp": 60.0,
+      "kd": 2.0
+    }
+  }
+}

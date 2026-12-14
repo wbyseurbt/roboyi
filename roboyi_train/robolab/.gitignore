@@ -1,0 +1,8 @@
+*.egg-info
+*.pyc
+.vscode
+outputs
+logs
+run_bash.sh
+wandb
+*.mp4
